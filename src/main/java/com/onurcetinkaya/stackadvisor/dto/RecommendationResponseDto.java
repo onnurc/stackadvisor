@@ -1,5 +1,5 @@
 package com.onurcetinkaya.stackadvisor.dto;
 
-public record RecommendationResponse(
+public record RecommendationResponseDto(
         String recommendedStack)
 {}
