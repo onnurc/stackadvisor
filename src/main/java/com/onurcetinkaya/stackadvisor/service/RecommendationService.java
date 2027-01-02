@@ -33,7 +33,8 @@ public class RecommendationService {
                         .effort(OutputConfig.Effort.MEDIUM))
                 .user(request.projectDescription())
                 .call()
-                .entity(Recommendation.class);
+                .entity(Recommendation.class,
+                        spec -> spec.useProviderStructuredOutput());
 
         return new RecommendationResponseDto(recommendedStack);
     }
