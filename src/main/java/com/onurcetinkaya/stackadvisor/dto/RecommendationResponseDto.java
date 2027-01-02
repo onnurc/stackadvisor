@@ -1,5 +1,7 @@
 package com.onurcetinkaya.stackadvisor.dto;
 
+import com.onurcetinkaya.stackadvisor.domain.Recommendation;
+
 public record RecommendationResponseDto(
-        String recommendedStack)
+        Recommendation recommendation)
 {}
